@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "build_profile": "production",
+  "uart_recovery_policy": "rom-download-enabled-v1",
+  "product": "VN081122",
+  "target": "esp32",
+  "channel": "beta",
+  "sequence": 3,
+  "version": "beta-000003",
+  "commit": "67476ed201d125e4ef6dd8b88a1ac54407e4df98",
+  "source_dirty": false,
+  "filename": "VN081122_ota_encrypted-67476ed.bin",
+  "url": "https://github.com/littleboot/VN081122-releases/releases/download/beta-000003/VN081122_ota_encrypted-67476ed.bin",
+  "size": 2429440,
+  "sha256": "4b251df48e88275d7b7894862db66def92063ee25e00739c10522d63cd39f7d9",
+  "application_sha256": "290cdda89a688d55a87203eee850682786d96c0ed634d881f23dac6df0a5c4b1"
+}
